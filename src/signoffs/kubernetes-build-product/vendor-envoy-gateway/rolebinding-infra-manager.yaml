@@ -1,4 +1,4 @@
 sourcePath: kubernetes-build-product/vendor-envoy-gateway/rolebinding-infra-manager.yaml
-checksum: sha256:3d5936e3870681d202f1a43593428e717361478d9a2f645838b59812b7a01700
+checksum: sha256:55e76ca822b9cec2377576ebf2331f4806a0678a652e97ac258c1ea80918f9ab
 reviewer: "Fred Cooke"
-signoffTimestamp: 2026-09-29T08:05:29Z
+signoffTimestamp: 2026-12-27T08:47:14Z
