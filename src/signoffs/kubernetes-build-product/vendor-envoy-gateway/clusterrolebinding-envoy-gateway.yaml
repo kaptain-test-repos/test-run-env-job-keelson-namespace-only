@@ -1,4 +1,4 @@
 sourcePath: kubernetes-build-product/vendor-envoy-gateway/clusterrolebinding-envoy-gateway.yaml
-checksum: sha256:e395ce593672b311818ba5095b53f8588fb0f0498ba7ae574fd97b9a85324948
+checksum: sha256:ea13fe6ea92386c5f8bc2be56e921f4f3360d34cc5fbc535de364124eb968592
 reviewer: "Fred Cooke"
-signoffTimestamp: 2026-09-29T08:05:29Z
+signoffTimestamp: 2026-12-27T08:47:14Z

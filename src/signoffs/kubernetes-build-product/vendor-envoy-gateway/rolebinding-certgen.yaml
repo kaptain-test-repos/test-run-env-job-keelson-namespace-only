@@ -1,4 +1,4 @@
 sourcePath: kubernetes-build-product/vendor-envoy-gateway/rolebinding-certgen.yaml
-checksum: sha256:8adc16cf33348d070586d59073da4b793fab94db94fd8447934b664414ee3b4a
+checksum: sha256:06837ef640b33c76694fa870d668bcc4c0b5b7e5d7218d81e20da24de40c9984
 reviewer: "Fred Cooke"
-signoffTimestamp: 2026-09-29T08:05:29Z
+signoffTimestamp: 2026-12-27T08:47:14Z
